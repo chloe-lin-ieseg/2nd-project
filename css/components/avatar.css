@@ -1,0 +1,6 @@
+.avatar {
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+	width: 50%;
+	height: 100px;
+	object-fit: cover;
+}
